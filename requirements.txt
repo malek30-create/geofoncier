@@ -1,0 +1,11 @@
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+SQLAlchemy==2.0.35
+GeoAlchemy2==0.15.2
+psycopg2-binary
+shapely==2.0.6
+pydantic==2.9.2
+geojson-pydantic==1.1.2
+python-dotenv==1.0.1
+pytest==8.3.3
+httpx==0.27.2
